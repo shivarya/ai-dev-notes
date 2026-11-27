@@ -1,0 +1,38 @@
+---
+title: Hub - agents, multi-agent setups and harness engineering
+summary: Compares the saved material on building and running AI agents, from learning resources to multi-agent coding setups and their risks.
+tags: [hub, agents, harness-engineering, multi-agent, context-engineering]
+use_when: building an AI agent or long-running coding agent; running several Claude Code agents in parallel; designing agent memory, context or approval flows
+updated: 2026-11-27
+---
+## Start here
+
+For running parallel coding agents, start with the **lead agent + helpers in git worktrees + one shared task file** pattern ([The lead-agent harness pattern - one lead, helpers in git worktrees, one shared task file](../notes/ai/2026-11-19-lead-agent-and-helpers-in-worktrees-harness-pattern.md)). It needs no new tools, because Claude Code supports worktrees natively. For understanding *why* it works, read the two Anthropic articles in [Three things to read to get good at harness engineering](../notes/ai/2026-05-22-three-reads-for-harness-engineering.md). Frameworks like Claude-Flow/Ruflo and Munder Difflin are optional extras with security caveats.
+
+## Compared
+
+The accuracy column comes from each note's review.
+
+| Item | What it's for | Accuracy | Note |
+|---|---|---|---|
+| Lead + helpers + task file | parallel Claude Code work, overnight runs | mostly-right | [note](../notes/ai/2026-11-19-lead-agent-and-helpers-in-worktrees-harness-pattern.md) |
+| Anthropic harness + context articles | the theory behind long-running agents | verified | [note](../notes/ai/2026-05-22-three-reads-for-harness-engineering.md) |
+| Harness-engineering course | make Claude Code/Codex finish tasks reliably | mostly-right | [note](../notes/ai/2026-05-20-free-course-learn-harness-engineering.md) |
+| Context-engineering rules | judgment over rules, progressive disclosure | verified | [note](../notes/ai/2026-08-06-new-rules-of-context-engineering-claude-5.md) |
+| Maven agentic-AI lessons | intro, enterprise design, agent evals | verified | [note](../notes/ai/2026-01-24-three-free-maven-lessons-on-agentic-ai.md) |
+| Kun Chen's workflow | WezTerm/tmux multi-agent setup (Mac scripts) | mostly-right | [note](../notes/ai/2026-07-02-kun-chen-agentic-coding-workflow-replicated.md) |
+| Claude-Flow / Ruflo | agent swarms with shared memory (security caveats) | mostly-right | [note](../notes/learning/2026-02-27-claude-flow-60-agents-in-parallel-with-security-caveats.md) |
+| Munder Difflin | 2D virtual office for coding agents | mostly-right | [note](../notes/ai/2026-08-18-munder-difflin-virtual-office-for-coding-agents.md) |
+| Approval fatigue | why rubber-stamping agent prompts fails | mostly-right | [note](../notes/ai/2026-09-28-human-in-the-loop-approval-fatigue.md) |
+| Make/Zapier vs n8n vs Python | choosing an automation level | mostly-right | [note](../notes/learning/2025-12-11-three-levels-of-ai-automation-make-n8n-python.md) |
+
+## Overlaps and conflicts
+
+- For a single agent, the one agent + playbooks idea (note) is a simpler alternative to multi-agent setups, but it is an unsourced opinion piece.
+- Claude-Flow (Feb) and Ruflo (May) were the same project; merged into one note.
+- The lead-agent pattern and Kun Chen's setup solve the same problem; the lead-agent one is tool-free and works on Windows.
+
+## Open gaps
+
+- Anthropic's primary page for the "Thousand-Agent Harness" figures was not found.
+- Which memory paper the harness-reads creator meant is unconfirmed.
