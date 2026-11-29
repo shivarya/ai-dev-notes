@@ -3,7 +3,7 @@ title: Hub - Claude Code tokens, cost and usage limits
 summary: Compares every saved tip and tool for spending fewer tokens and staying under Claude Code usage limits, from free habits to add-ons.
 tags: [hub, claude-code, tokens, usage-limits, cost, context]
 use_when: hitting Claude Code usage limits; sessions feel expensive or context fills up; deciding whether a token-saving plugin is worth installing
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 ## Start here
 
@@ -23,13 +23,14 @@ The accuracy column comes from each note's review.
 | Ponytail | reuse existing code, write less (benchmarks disputed) | verified | [note](../notes/ai/2026-06-21-ponytail-claude-code-skill-benchmarked-with-opus.md) |
 | OmniRoute, Claude Mem, Headroom | fallback gateway, memory, context compression | mostly-right | [note](../notes/ai/2026-08-04-five-claude-code-plugins-omniroute-claude-mem-headroom.md) |
 | OmniRoute, Headroom, Task Observer | same tools, shorter list | mostly-right | [note](../notes/ai/2026-08-05-three-claude-code-skills-omniroute-headroom-task-observer.md) |
-| Code Mode / programmatic tool calling | why big MCP tool lists eat context | verified | [note](../notes/ai/2026-11-20-cloudflare-code-mode-and-programmatic-tool-calling.md) |
+| Code Mode / programmatic tool calling | why big MCP tool lists eat context; worked 190K to 17K example; Claude Code's experimental Code Mode | verified | [note](../notes/ai/2026-11-20-cloudflare-code-mode-and-programmatic-tool-calling.md) |
 
 ## Overlaps and conflicts
 
 - OmniRoute and Headroom appear in two lists by different creators; the 08-04 note is the fuller one.
 - Graphify appears in 5 notes, which makes it the most-repeated token saver.
 - Dario and OmniRoute route around plan limits or billing; check Anthropic's terms before relying on them.
+- Code Mode is now covered by three reels in one note; Claude Code has its own experimental version (`CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`), which some tools may not support yet.
 
 ## Open gaps
 

@@ -3,7 +3,7 @@ title: Hub - Claude Code setup, skills and plugins
 summary: Compares the Claude Code skills, plugins and setup kits saved across many list reels, with one recommended starting set.
 tags: [hub, claude-code, skills, plugins, setup]
 use_when: setting up Claude Code in a new project; choosing which skills or plugins to install; asked which Claude Code add-ons are worth it
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 ## Start here
 
@@ -25,6 +25,7 @@ The accuracy column comes from each note's review.
 | Context-engineering rules | how to write CLAUDE.md / skills for Claude 5-era models | verified | [note](../notes/ai/2026-08-06-new-rules-of-context-engineering-claude-5.md) |
 | Skill audit vs Anthropic guidance | clean up and fix your own skills | verified | [note](../notes/ai/2026-10-09-auditing-claude-skills-against-anthropic-authoring-guide.md) |
 | ccstatusline | status bar with model, context left, cost | verified | [note](../notes/learning/2026-03-30-claude-code-status-bar-ccstatusline.md) |
+| November 2026 features | install as app, MCP skills and tasks, Code Mode, /ship, Meetings | mostly-right | [note](../notes/ai/2026-11-27-ten-claude-upgrades-november-2026-roundup.md) |
 
 **Plugin and skill lists (overlapping)**
 
@@ -47,7 +48,8 @@ The accuracy column comes from each note's review.
 | The Council | five advisors argue against your decision | verified | [note](../notes/ai/2026-05-22-the-council-claude-skill-five-advisors-against-yes-man-answers.md) |
 | HTML for review output | ask for plans as HTML, not long markdown | verified | [note](../notes/ai/2026-05-17-html-instead-of-markdown-for-reviewing-ai-output.md) |
 | Stack Diagram | architecture diagram from one sentence | verified | [note](../notes/ai/2026-11-06-stack-diagram-claude-code-skill.md) |
-| Modern Web Guidance | stops outdated web code | mostly-right | [note](../notes/ai/2026-11-14-modern-web-guidance-skill-for-ai-coding.md) |
+| Modern Web Guidance | stops outdated web code (also Codex, Antigravity) | mostly-right | [note](../notes/ai/2026-11-14-modern-web-guidance-skill-for-ai-coding.md) |
+| mobile-agent-testers | plugin: agents test a mobile app on 20 simulated phones | verified | [note](../notes/ai/2026-11-24-mobile-agent-testers-claude-code-agents-test-app-on-20-phones.md) |
 | Agent Reach | lets Claude read Reddit, X, YouTube links | verified | [note](../notes/tips/2026-09-30-agent-reach-lets-claude-read-reddit-and-x.md) |
 | Remotion + FFmpeg + Whisper | edit a whole video with Claude Code | verified | [note](../notes/ai/2026-10-26-editing-video-with-claude-code-remotion-ffmpeg.md) |
 | HyperFrames reel editor | reusable reel editor in Claude desktop | verified | [note](../notes/ai/2026-11-19-ai-reel-editor-in-claude-desktop-hyperframes-ffmpeg-whisper.md) |

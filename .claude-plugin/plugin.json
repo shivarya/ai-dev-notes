@@ -1,6 +1,6 @@
 {
   "name": "ai-dev-notes",
-  "version": "2026.11.27",
+  "version": "2026.11.29",
   "description": "Reviewed notes on AI and developer tools (Claude Code skills and plugins, agents, AI-built web design, local LLMs, RAG) as a Claude Code skill. Each note credits and links its source.",
   "author": {
     "name": "shivarya",

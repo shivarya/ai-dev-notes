@@ -10,7 +10,7 @@
       "name": "ai-dev-notes",
       "source": "./",
       "description": "Reviewed notes on AI and developer tools (Claude Code skills and plugins, agents, AI-built web design, local LLMs, RAG) as a Claude Code skill. Each note credits and links its source.",
-      "version": "2026.11.27"
+      "version": "2026.11.29"
     }
   ]
 }

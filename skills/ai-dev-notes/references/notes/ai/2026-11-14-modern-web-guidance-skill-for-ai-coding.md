@@ -3,11 +3,12 @@ title: Modern Web Guidance — a skill that stops AI writing outdated web code
 summary: A free GitHub repo/skill for Claude Code and GitHub Copilot with about 250 browser-vendor guides, so the AI uses built-in browser features instead of installing packages for pop-ups, menus and transitions.
 tags: [claude-code, github-copilot, skills, web-development, html, accessibility, github-repo]
 source_url: https://www.instagram.com/reel/DfuzpzwBsa4/
+also_from: [https://www.instagram.com/reel/Dfvc0whjDKH/]
 author: "@thebotfather.ai"
 posted: 2026-11-14
 use_when: starting or reviewing any website or web UI built with an AI coding tool; before asking AI for modals, menus, tooltips or page transitions
 accuracy: mostly-right
-reviewed: 2026-11-27
+reviewed: 2026-11-29
 ---
 
 ## TL;DR
@@ -59,3 +60,19 @@ Sources: [Chrome docs: Get started with Modern Web Guidance](https://developer.c
 - **Guide count:** the README lists 206 developer use cases (the count grows), not 250.
 - **Main install:** `npx modern-web-guidance@latest install` (interactive, needs Node.js 22+); the Claude Code plugin commands above are still listed as an alternative.
 - Source: [GoogleChrome/modern-web-guidance README](https://github.com/GoogleChrome/modern-web-guidance).
+
+## Update 2026-11-29 (from @tjrobertsondigital)
+A web agency owner makes the same case from the agency side ([reel](https://www.instagram.com/reel/Dfvc0whjDKH/), posted 15 Nov 2026):
+- AI-built sites are usually fast and mostly follow best practice, but an expert reviewing the code closely finds practices that are out of date, because the models learned from decades of web code.
+- Agencies like his have had to write and maintain their own best-practice skills for the AI. Modern Web Guidance hands that job to experts in HTML, CSS, JavaScript and accessibility who maintain it, for free.
+- He says the CLI works with Claude Code, Codex/ChatGPT and Antigravity, and points to Google's announcement for setup: `developer.chrome.com/blog/modern-web-guidance-v1`.
+- His opinion: this removes another reason to build new sites on WordPress.
+
+**Filled in from research (2026-11-29)**
+- The announcement is "Modern Web Guidance 1.0: The web platform expertise your coding agent is missing" ([Chrome blog](https://developer.chrome.com/blog/modern-web-guidance-v1)). Version 1.0 adds a modernization workflow that analyses existing HTML, CSS, JavaScript and `package.json` for safe upgrades.
+- **Codex install** ([Chrome docs](https://developer.chrome.com/docs/modern-web-guidance/get-started)):
+  ```
+  codex plugin marketplace add GoogleChrome/modern-web-guidance
+  codex plugin add modern-web-guidance@googlechrome
+  ```
+- The docs recommend `npx modern-web-guidance@latest install` because only that route updates automatically; Antigravity install commands differ between Chrome's pages, so check the current docs.

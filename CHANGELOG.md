@@ -2,6 +2,23 @@
 
 One entry per update of the published notes.
 
+## 2026.11.29 (2026-11-29)
+
+Added 9:
+- Staying focused while Claude works - fast mode, one "chief of staff" thread, and rote tasks for the wait
+- Clouds Against Humanity - a free GitHub wiki course on cloud security, zero trust and privacy (ChiefGyk3D)
+- Golden-ratio scale for UI spacing, layout split and type sizes (1.618)
+- Karpathy's four ways to get clearer explanations from an LLM - ASD-STE100 English, diagrams, HTML pages, explainer videos
+- mobile-agent-testers - 20 Claude Code agents test your mobile app on 20 simulated phones on GitHub Actions
+- Five security documents to write before vibe coding (or commissioning) an app
+- Twenty things to have Claude check before a website goes live, with a ready prompt
+- Ten Claude upgrades from November 2026 in one list (install as app, MCP skills and tasks, Code Mode, /ship, Whiteboards, Sheets, Data, Meetings, advisor, monthly recap)
+- Pill-button CSS that keeps the icon concentric and the text padding optically even (Ariakit)
+
+Updated 2:
+- Modern Web Guidance — a skill that stops AI writing outdated web code
+- Cloudflare Code Mode and programmatic tool calling - agents writing code instead of one tool call at a time
+
 ## 2026.11.27 (2026-11-27)
 
 Added 123:

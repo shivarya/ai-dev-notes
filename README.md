@@ -1,12 +1,12 @@
 # ai-dev-notes
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Notes](https://img.shields.io/badge/notes-123-blue) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![Updated](https://img.shields.io/badge/reviewed-2026--11--27-green)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Notes](https://img.shields.io/badge/notes-132-blue) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![Updated](https://img.shields.io/badge/reviewed-2026--11--29-green)
 
 Reviewed notes on AI and developer tools: Claude Code skills and plugins, agent workflows, AI-built web design, local LLMs, RAG, and developer learning material. They are packaged as a **Claude Code skill**, so Claude can look things up while you work.
 
 Each note summarises a short public video from a creator and links back to it. Every note was then checked against primary sources such as the official repo, docs or maker's page. Only notes that held up and are worth using are here.
 
-**123 notes** (69 ai, 45 learning, 9 tips) and **6 topic hubs**. Last reviewed 2026-11-27.
+**132 notes** (77 ai, 46 learning, 9 tips) and **6 topic hubs**. Last reviewed 2026-11-29.
 
 ## Install
 
