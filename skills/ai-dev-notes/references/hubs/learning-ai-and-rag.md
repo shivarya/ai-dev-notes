@@ -3,7 +3,7 @@ title: Hub - learning AI (courses, lectures, papers) and RAG
 summary: One place for the saved AI learning material (free courses, Maven lectures, reading lists, papers) and the RAG-specific notes, with a suggested order.
 tags: [hub, learning, courses, research-papers, rag, maven, machine-learning]
 use_when: planning what AI or ML material to study next; starting a RAG project; asked for AI courses, papers or lectures
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 ## Start here
 
@@ -34,11 +34,13 @@ The accuracy column comes from each note's review.
 | OpenDataLoader PDF | fast PDF to Markdown/JSON with OCR | verified | [note](../notes/ai/2026-04-15-opendataloader-pdf-parser-for-rag.md) |
 | IBM STAIR | retrieval by table of contents, no chunking | verified | [note](../notes/ai/2026-09-18-ibm-stair-rag-with-table-of-contents-no-chunking.md) |
 | Recursive Language Models | long-context decay and a workaround | verified | [note](../notes/learning/2026-02-09-recursive-language-models-mit-rlm-paper.md) |
+| Agentic search vs RAG for code | why Claude Code dropped its vector index for grep/read | verified | [note](../notes/ai/2026-12-04-why-coding-agents-use-agentic-search-instead-of-rag.md) |
 
 ## Overlaps and conflicts
 
 - The Maven agentic-AI lessons were saved twice (two creators); merged.
 - Ilya 30u30 and the six-papers list overlap on the transformer-era papers; the six-paper list is the short version.
+- RAG vs agentic search: for code, Anthropic found grep/read loops beat a vector index (no stale index, exact references); the RAG notes here remain the right tools for documents.
 
 ## Open gaps
 

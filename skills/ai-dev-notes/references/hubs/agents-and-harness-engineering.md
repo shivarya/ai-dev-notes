@@ -3,7 +3,7 @@ title: Hub - agents, multi-agent setups and harness engineering
 summary: Compares the saved material on building and running AI agents, from learning resources to multi-agent coding setups and their risks.
 tags: [hub, agents, harness-engineering, multi-agent, context-engineering]
 use_when: building an AI agent or long-running coding agent; running several Claude Code agents in parallel; designing agent memory, context or approval flows
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 ## Start here
 
@@ -25,6 +25,9 @@ The accuracy column comes from each note's review.
 | Claude-Flow / Ruflo | agent swarms with shared memory (security caveats) | mostly-right | [note](../notes/learning/2026-02-27-claude-flow-60-agents-in-parallel-with-security-caveats.md) |
 | Munder Difflin | 2D virtual office for coding agents | mostly-right | [note](../notes/ai/2026-08-18-munder-difflin-virtual-office-for-coding-agents.md) |
 | Code Mode / programmatic tool calling | agents write one script instead of many tool calls | verified | [note](../notes/ai/2026-11-20-cloudflare-code-mode-and-programmatic-tool-calling.md) |
+| Agentic search vs RAG | why coding agents grep and read instead of using a vector index | verified | [note](../notes/ai/2026-12-04-why-coding-agents-use-agentic-search-instead-of-rag.md) |
+| Verifiers gate "done" | write tests first; the agent may report done only when all pass | mostly-right | [note](../notes/ai/2026-11-30-five-tip-claude-setup-model-split-html-explanations-verifiers-two-agents.md) |
+| Comment cleanup for agents | "excuse" comments spread hacks; ADRs plus one-line pointers | mostly-right | [note](../notes/ai/2026-12-01-matt-pocock-delete-code-comments-prompt-and-the-catch.md) |
 | mobile-agent-testers | 20 Claude Code agents test an app on simulated phones | verified | [note](../notes/ai/2026-11-24-mobile-agent-testers-claude-code-agents-test-app-on-20-phones.md) |
 | Approval fatigue | why rubber-stamping agent prompts fails | mostly-right | [note](../notes/ai/2026-09-28-human-in-the-loop-approval-fatigue.md) |
 | Make/Zapier vs n8n vs Python | choosing an automation level | mostly-right | [note](../notes/learning/2025-12-11-three-levels-of-ai-automation-make-n8n-python.md) |

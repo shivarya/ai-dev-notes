@@ -1,13 +1,14 @@
 ---
 title: Turn a selfie into a professional headshot with Gemini Nano Banana Pro
 summary: Upload a clear photo to Gemini, choose Create images with the Thinking model, and paste a long studio-portrait prompt (given in full) to get a headshot without paying a photographer.
-tags: [gemini, nano-banana-pro, headshot, prompt, image-editing, ai]
+tags: [gemini, nano-banana-pro, chatgpt, headshot, prompt, image-editing, ai]
 source_url: https://www.instagram.com/p/DRzU1auCGeK/
+also_from: [https://www.instagram.com/reel/DggcDOaq8tB/]
 author: "@evolving.ai"
 posted: 2025-12-03
-use_when: needing a LinkedIn or CV profile photo; editing a selfie with Gemini or Nano Banana; writing prompts for studio-style portraits
+use_when: needing a LinkedIn or CV profile photo; editing a selfie with Gemini, Nano Banana or ChatGPT; writing prompts for studio-style portraits
 accuracy: mostly-right
-reviewed: 2026-11-27
+reviewed: 2026-12-06
 ---
 
 ## TL;DR
@@ -35,3 +36,15 @@ Note: the caption writes the background colour as '# 141414' with a space; slide
 
 ## Review 2026-11-27
 - The Gemini app's image model has moved on. Google's Gemini image page now lists Nano Banana 2 (free) and Nano Banana 2.1 (Google AI Pro, Plus or Ultra plans). Nano Banana Pro is now reached by paid users through an image's three-dot menu, "Regenerate with Pro". The "pick Thinking" step from the reel matched Google's original Nano Banana Pro guide; today you just choose Create images in the Tools menu and paste the prompt. The prompt itself still applies. Sources: [Gemini image generation overview](https://gemini.google/overview/image-generation/), [Google: where to use Nano Banana Pro](https://blog.google/products/gemini/where-to-use-nano-banana-pro/).
+
+## Update 2026-12-06 (from @david_knowsai)
+A reel shows the same idea in ChatGPT: upload a selfie, then type a short "code" to get a styled photo that keeps your face. The five shown:
+- `/linkedin headshot`: clean corporate headshot with studio lighting
+- `/film camera`: candid look, as if shot on 35 mm film
+- `/keynote`: you on stage under lights, as if presenting
+- `/suit up`: you in a tailored suit, nothing else changed
+- `/golden hour`: outdoors at sunset with soft warm light
+
+More "codes" are gated behind a comment.
+
+Note: these are not built-in ChatGPT commands; ChatGPT simply reads the short phrase as an image-edit instruction, so the longer prompt above gives more control over lighting and framing. A commenter who tried it said the face changed just enough that they did not recognise themselves, the same identity-drift risk noted above. The reel does not say whether the free or paid ChatGPT was used.

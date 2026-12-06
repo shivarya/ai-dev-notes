@@ -48,3 +48,5 @@ The reel never names the repo, but the headline match is CleanYourTV. Sources fo
 - Search results disagree on the repo's star count and say it was previously called tv-vibehack; check the current README before running anything, and review each command the agent proposes.
 
 Not found: the creator's own custom home-screen and Doctor Doom chess prompts.
+
+Related: [Couch TV](../ai/2026-11-12-couch-tv-open-source-tv-home-screen-and-phone-remote.md), an open-source replacement home screen and phone remote for Google TV and Android TV, also set up with Claude Code.

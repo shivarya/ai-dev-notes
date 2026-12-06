@@ -2,6 +2,28 @@
 
 One entry per update of the published notes.
 
+## 2026.12.6 (2026-12-06)
+
+Added 14:
+- Research your own job with Claude, then turn the research into a skill
+- Couch TV - a free open-source TV home screen and phone remote, set up with Claude Code
+- Turning a floor plan into a furnished 3D walkthrough with Claude (7 prompts, three.js)
+- A minimal Claude Code setup in five tips - Opus orchestrates, HTML explanations, verifiers first, two subscriptions, cross-agent review
+- End long Claude Code sessions with a six-part handoff file, then /clear
+- Matt Pocock's prompt to delete code comments for AI agents, and the catch
+- fast-anything - profile an app and have Claude Code or Codex port only the slow functions to Rust
+- Claude Code model split - Sonnet as main model, Opus as advisor, Haiku for subagents
+- Why coding agents like Claude Code dropped RAG for agentic search (glob, grep, read)
+- Nine product and startup books as Claude skills (wondelai/skills - Mom Test, Lean Startup, Hooked and more)
+- Build an anti-AI-writing skill from Wikipedia's "Signs of AI writing" page
+- Ten design patterns explained with one car (interview cheat sheet)
+- Three steps so a lost phone does not lock you out - Google backup codes, Stolen Device Protection, IMEI on Sanchar Saathi
+- Seven open-source tools to replace paid services when building apps (Coolify, PocketBase, Better Auth, Umami, GlitchTip, Penpot, Documenso)
+
+Updated 2:
+- Turn a selfie into a professional headshot with Gemini Nano Banana Pro
+- Debloating and restyling an Android TV with Claude Code
+
 ## 2026.11.29 (2026-11-29)
 
 Added 9:
