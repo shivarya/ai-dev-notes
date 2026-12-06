@@ -7,10 +7,118 @@
   },
   "plugins": [
     {
+      "author": {
+        "name": "shivarya",
+        "url": "https://github.com/shivarya"
+      },
+      "homepage": "https://github.com/shivarya/ai-dev-notes",
+      "repository": "https://github.com/shivarya/ai-dev-notes",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "claude-code",
+        "skills",
+        "knowledge-base",
+        "ai-tools",
+        "agents",
+        "web-design",
+        "local-llm",
+        "rag"
+      ],
       "name": "ai-dev-notes",
       "source": "./",
+      "strict": false,
       "description": "Reviewed notes on AI and developer tools (Claude Code skills and plugins, agents, AI-built web design, local LLMs, RAG) as a Claude Code skill. Each note credits and links its source.",
-      "version": "2026.12.6"
+      "version": "2026.12.6",
+      "skills": [
+        "./skills/ai-dev-notes"
+      ]
+    },
+    {
+      "name": "coding-agent-workflow",
+      "source": "./",
+      "strict": false,
+      "description": "Skills for working well with Claude Code: setup and core plugins, CLAUDE.md rules, session handoffs, token and usage budgets, finding and vetting third-party skills, writing your own skills, parallel agents in worktrees, spec-build-review loops, and PR review and porting hot code.",
+      "version": "2026.12.6",
+      "author": {
+        "name": "shivarya",
+        "url": "https://github.com/shivarya"
+      },
+      "homepage": "https://github.com/shivarya/ai-dev-notes",
+      "license": "CC-BY-4.0",
+      "skills": [
+        "./skills/coding-agent-bootstrap",
+        "./skills/agent-instructions-authoring",
+        "./skills/session-handoff",
+        "./skills/token-budget",
+        "./skills/skill-discovery-vetting",
+        "./skills/skill-authoring-audit",
+        "./skills/multi-agent-worktrees",
+        "./skills/spec-build-review-loop",
+        "./skills/code-review-and-port"
+      ]
+    },
+    {
+      "name": "ai-design",
+      "source": "./",
+      "strict": false,
+      "description": "Skills for AI-built visuals: making AI-generated UI look designed, DESIGN.md and Figma to code, diagrams, interactive HTML output, image and SVG editing, and video editing with Claude.",
+      "version": "2026.12.6",
+      "author": {
+        "name": "shivarya",
+        "url": "https://github.com/shivarya"
+      },
+      "homepage": "https://github.com/shivarya/ai-dev-notes",
+      "license": "CC-BY-4.0",
+      "skills": [
+        "./skills/ai-ui-design-polish",
+        "./skills/design-system-figma",
+        "./skills/visual-diagrams",
+        "./skills/interactive-html-output",
+        "./skills/image-svg-editing",
+        "./skills/ai-video-editing"
+      ]
+    },
+    {
+      "name": "dev-tools",
+      "source": "./",
+      "strict": false,
+      "description": "Skills for building and shipping software: frontend architecture and performance, website launch and security, browser and mobile QA, local LLMs, RAG document pipelines, open-source stack choices, public APIs and datasets, studying codebases, Windows dev setup, and device and Wi-Fi tuning with an agent.",
+      "version": "2026.12.6",
+      "author": {
+        "name": "shivarya",
+        "url": "https://github.com/shivarya"
+      },
+      "homepage": "https://github.com/shivarya/ai-dev-notes",
+      "license": "CC-BY-4.0",
+      "skills": [
+        "./skills/frontend-architecture",
+        "./skills/website-launch-security",
+        "./skills/browser-mobile-qa",
+        "./skills/run-local-llm",
+        "./skills/rag-document-pipeline",
+        "./skills/oss-stack-selector",
+        "./skills/public-api-finder",
+        "./skills/study-and-codewiki",
+        "./skills/windows-dev-setup",
+        "./skills/device-and-wifi-tuning"
+      ]
+    },
+    {
+      "name": "writing-and-decisions",
+      "source": "./",
+      "strict": false,
+      "description": "Skills for text and judgement: writing that does not read as AI-generated, and pressure-testing decisions and product ideas with structured advisors and product frameworks.",
+      "version": "2026.12.6",
+      "author": {
+        "name": "shivarya",
+        "url": "https://github.com/shivarya"
+      },
+      "homepage": "https://github.com/shivarya/ai-dev-notes",
+      "license": "CC-BY-4.0",
+      "skills": [
+        "./skills/anti-ai-writing",
+        "./skills/decision-council"
+      ]
     }
   ]
 }

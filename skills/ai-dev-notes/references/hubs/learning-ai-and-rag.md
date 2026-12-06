@@ -35,6 +35,7 @@ The accuracy column comes from each note's review.
 | IBM STAIR | retrieval by table of contents, no chunking | verified | [note](../notes/ai/2026-09-18-ibm-stair-rag-with-table-of-contents-no-chunking.md) |
 | Recursive Language Models | long-context decay and a workaround | verified | [note](../notes/learning/2026-02-09-recursive-language-models-mit-rlm-paper.md) |
 | Agentic search vs RAG for code | why Claude Code dropped its vector index for grep/read | verified | [note](../notes/ai/2026-12-04-why-coding-agents-use-agentic-search-instead-of-rag.md) |
+| Eight layers around an LLM | where RAG sits in a production assistant | mostly-right | [note](../notes/ai/2026-10-28-eight-layers-around-an-llm-for-company-ai.md) |
 
 ## Overlaps and conflicts
 

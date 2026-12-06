@@ -4,6 +4,21 @@ One entry per update of the published notes.
 
 ## 2026.12.6 (2026-12-06)
 
+Added 6:
+- One agent plus playbooks (the "AI delegation loop") instead of many agents
+- A shared cloud file system so people and AI agents work on the same live files (Compound's design on Cloudflare)
+- The eight layers you bolt around an LLM to make a company AI
+- Let a coding agent diagnose and tune your Wi-Fi (Bruno Volpato's prompt)
+- Turning 13,000 personal photos into a 3D force graph with local image processing and an LLM
+- Parsing a 300GB JSON file with 8 different parsers
+
+Updated 1:
+- The lead-agent harness pattern - one lead, helpers in git worktrees, one shared task file
+
+Added skills: agent-instructions-authoring, ai-ui-design-polish, ai-video-editing, anti-ai-writing, browser-mobile-qa, code-review-and-port, coding-agent-bootstrap, decision-council, design-system-figma, device-and-wifi-tuning, frontend-architecture, image-svg-editing, interactive-html-output, multi-agent-worktrees, oss-stack-selector, public-api-finder, rag-document-pipeline, run-local-llm, session-handoff, skill-authoring-audit, skill-discovery-vetting, spec-build-review-loop, study-and-codewiki, token-budget, visual-diagrams, website-launch-security, windows-dev-setup
+
+## 2026.12.6 (2026-12-06)
+
 Added 14:
 - Research your own job with Claude, then turn the research into a skill
 - Couch TV - a free open-source TV home screen and phone remote, set up with Claude Code
