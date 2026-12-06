@@ -16,7 +16,7 @@ Single-turn AI advice suffers from sycophancy—ask whether an idea is good and 
 
 **Do not use when:**
 - Implementing and verifying code against an already-agreed spec—see `spec-build-review-loop`.
-- Auditing a pull request diff or cleaning up comments—see `code-review-and-port`.
+- Auditing a pull request diff or cleaning up comments—see `pr-review-and-comments`.
 - Evaluating third-party skills for security before installation—see `skill-discovery-vetting`.
 
 ## Steps and decision rules

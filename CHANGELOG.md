@@ -4,6 +4,14 @@ One entry per update of the published notes.
 
 ## 2026.12.6 (2026-12-06)
 
+Added skills: android-tv-setup, home-wifi-diagnosis, pr-review-and-comments, repo-onboarding, rust-hot-path-port, study-workflows
+
+Updated skills: decision-council, spec-build-review-loop, windows-dev-setup
+
+Removed skills: code-review-and-port, device-and-wifi-tuning, study-and-codewiki
+
+## 2026.12.6 (2026-12-06)
+
 Added 6:
 - One agent plus playbooks (the "AI delegation loop") instead of many agents
 - A shared cloud file system so people and AI agents work on the same live files (Compound's design on Cloudflare)

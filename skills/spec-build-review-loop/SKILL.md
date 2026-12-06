@@ -1,6 +1,6 @@
 ---
 name: spec-build-review-loop
-description: Sets up a self-fixing spec, build and review loop (three project skills) and script-checkable parity verification for coding agents. Use when starting a non-trivial feature to stop prompt-by-prompt iteration, when the user says "interview me before coding" or "keep fixing until it matches the spec", forcing an agent to interview for a spec before coding, looping implementation against an acceptance checklist until clean, or verifying a legacy code migration with Anthropic's code-modernization plugin, differential output comparison, adversarial edge cases, and canary fault checks. For reviewing an existing PR, see code-review-and-port; for parallel agents, see multi-agent-worktrees.
+description: Sets up a self-fixing spec, build and review loop (three project skills) and script-checkable parity verification for coding agents. Use when starting a non-trivial feature to stop prompt-by-prompt iteration, when the user says "interview me before coding" or "keep fixing until it matches the spec", forcing an agent to interview for a spec before coding, looping implementation against an acceptance checklist until clean, or verifying a legacy code migration with Anthropic's code-modernization plugin, differential output comparison, adversarial edge cases, and canary fault checks. For reviewing an existing PR, see pr-review-and-comments; for parallel agents, see multi-agent-worktrees.
 ---
 
 # Spec-Build-Review Loops and Parity Verification
@@ -15,7 +15,7 @@ Prompting an agent piece by piece invites scope creep, missed requirements, and 
 - Migrating or rewriting legacy code where passing happy-path unit tests hides edge-case divergence.
 
 **Do not use when:**
-- Reviewing an already-open PR, auditing inline comments, or porting hot functions to Rust—see `code-review-and-port`.
+- Reviewing an already-open PR or auditing inline comments (`pr-review-and-comments`), or porting hot functions to Rust (`rust-hot-path-port`).
 - Writing root `CLAUDE.md` / `AGENTS.md` behavioral rules—see `agent-instructions-authoring`.
 - Coordinating multiple parallel agents in separate Git branches—see `multi-agent-worktrees`.
 - Handing off long-running session state before `/clear`—see `session-handoff`.

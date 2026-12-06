@@ -1,6 +1,6 @@
 ---
 name: windows-dev-setup
-description: Cleans, inspects and customizes a Windows 10 or 11 developer workstation with Win11Debloat (bloatware, telemetry, Copilot/Recall; restore point first), System Informer or Sysinternals Process Explorer, Seelen UI and the VS Code Vibrancy Continued extension. Use when the user is setting up a fresh Windows PC and asks to "remove bloatware" or "debloat Windows", gets "file is in use by another program" and needs to find the locking process, wants a better Task Manager, wants a custom dock, top bar or tiling windows, or wants glass, acrylic or Mica transparency in VS Code or Cursor. For Wi-Fi, router or Android TV tuning, see device-and-wifi-tuning.
+description: Cleans, inspects and customizes a Windows 10 or 11 developer workstation with Win11Debloat (bloatware, telemetry, Copilot/Recall; restore point first), System Informer or Sysinternals Process Explorer, Seelen UI and the VS Code Vibrancy Continued extension. Use when the user is setting up a fresh Windows PC and asks to "remove bloatware" or "debloat Windows", gets "file is in use by another program" and needs to find the locking process, wants a better Task Manager, wants a custom dock, top bar or tiling windows, or wants glass, acrylic or Mica transparency in VS Code or Cursor. For Wi-Fi or router tuning, see home-wifi-diagnosis; for Android TV debloating, see android-tv-setup.
 ---
 
 # Windows Developer Machine Setup and Utilities
@@ -16,7 +16,7 @@ Prepare a clean, debuggable Windows 10/11 development environment without breaki
 - Adding glass, acrylic, or Mica translucency to VS Code, VSCodium, or Cursor.
 
 **Do not use when:**
-- Tuning Wi-Fi adapters or router settings (`device-and-wifi-tuning`).
+- Tuning Wi-Fi adapters or router settings (`home-wifi-diagnosis`).
 - Configuring Claude Code plugins and `.claude/` kits (`coding-agent-bootstrap`).
 
 ## Steps

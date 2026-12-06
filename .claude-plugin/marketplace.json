@@ -37,7 +37,7 @@
       "name": "coding-agent-workflow",
       "source": "./",
       "strict": false,
-      "description": "Skills for working well with Claude Code: setup and core plugins, CLAUDE.md rules, session handoffs, token and usage budgets, finding and vetting third-party skills, writing your own skills, parallel agents in worktrees, spec-build-review loops, and PR review and porting hot code.",
+      "description": "Skills for working well with Claude Code: setup and core plugins, CLAUDE.md rules, session handoffs, token and usage budgets, finding and vetting third-party skills, writing your own skills, parallel agents in worktrees, spec-build-review loops, PR review and comment cleanup, and porting hot code to Rust.",
       "version": "2026.12.6",
       "author": {
         "name": "shivarya",
@@ -54,7 +54,8 @@
         "./skills/skill-authoring-audit",
         "./skills/multi-agent-worktrees",
         "./skills/spec-build-review-loop",
-        "./skills/code-review-and-port"
+        "./skills/pr-review-and-comments",
+        "./skills/rust-hot-path-port"
       ]
     },
     {
@@ -82,7 +83,7 @@
       "name": "dev-tools",
       "source": "./",
       "strict": false,
-      "description": "Skills for building and shipping software: frontend architecture and performance, website launch and security, browser and mobile QA, local LLMs, RAG document pipelines, open-source stack choices, public APIs and datasets, studying codebases, Windows dev setup, and device and Wi-Fi tuning with an agent.",
+      "description": "Skills for building and shipping software: frontend architecture and performance, website launch and security, browser and mobile QA, local LLMs, RAG document pipelines, open-source stack choices, public APIs and datasets, onboarding to unfamiliar repos, study and coding practice, Windows dev setup, home Wi-Fi diagnosis, and Android TV debloating.",
       "version": "2026.12.6",
       "author": {
         "name": "shivarya",
@@ -98,9 +99,11 @@
         "./skills/rag-document-pipeline",
         "./skills/oss-stack-selector",
         "./skills/public-api-finder",
-        "./skills/study-and-codewiki",
+        "./skills/repo-onboarding",
+        "./skills/study-workflows",
         "./skills/windows-dev-setup",
-        "./skills/device-and-wifi-tuning"
+        "./skills/home-wifi-diagnosis",
+        "./skills/android-tv-setup"
       ]
     },
     {
