@@ -2,6 +2,12 @@
 
 One entry per update of the published notes.
 
+## 2026.12.7 (2026-12-07)
+
+Added skills: learning-roadmaps
+
+Updated skills: ai-ui-design-polish, study-workflows
+
 ## 2026.12.6 (2026-12-06)
 
 Added skills: android-tv-setup, home-wifi-diagnosis, pr-review-and-comments, repo-onboarding, rust-hot-path-port, study-workflows
