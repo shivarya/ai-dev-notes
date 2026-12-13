@@ -1,6 +1,6 @@
 # ai-dev-notes: index
 
-152 reviewed notes. Each line gives the title, accuracy, a one-sentence summary, when to use it, and tags. Read the matching hub first.
+153 reviewed notes. Each line gives the title, accuracy, a one-sentence summary, when to use it, and tags. Read the matching hub first.
 
 ## hubs (6)
 
@@ -11,8 +11,9 @@
 - [Hub - learning AI (courses, lectures, papers) and RAG](hubs/learning-ai-and-rag.md) — One place for the saved AI learning material (free courses, Maven lectures, reading lists, papers) and the RAG-specific notes, with a suggested order.
 - [Hub - running LLMs locally](hubs/local-llms.md) — Compares the saved notes on running models locally, with an 8 GB VRAM consumer GPU as the yardstick.
 
-## ai (92)
+## ai (93)
 
+- [Ten Claude Code habits that make newer models worse, and /doctor prompt-audit to find them](notes/ai/2026-12-11-prompt-audit-ten-habits-that-make-claude-code-worse.md) `[mostly-right]` — Newer Claude models do better with goals than with step-by-step scripts, forced subagents, per-step reviewers or "think step by step" rules, and /doctor prompt-audit flags these outdated rules in CLAUDE.md, rules and skills. *Use when: cleaning up or writing a CLAUDE.md, AGENTS.md, rules or skills; Claude Code feels expensive or over-cautious after a model upgrade; deciding whether to force subagents or add review steps.* `claude-code, claude-md, prompt-audit, doctor, context-engineering, tokens, subagents, effort`
 - [Build an anti-AI-writing skill from Wikipedia's "Signs of AI writing" page](notes/ai/2026-12-05-anti-ai-writing-skill-from-wikipedia-signs-of-ai-writing.md) `[verified]` — Instead of asking Claude to "humanize" text, have it read Wikipedia's Signs of AI writing page, list every pattern, and turn that list into a skill with skill-creator so all later writing avoids those tells. *Use when: Claude's drafts for posts, captions, emails or docs sound like AI; writing a style or tone skill; deciding between building a writing skill yourself and installing Humanizer.* `claude, skills, skill-creator, writing, humanizer, wikipedia, prompts`
 - [Nine product and startup books as Claude skills (wondelai/skills - Mom Test, Lean Startup, Hooked and more)](notes/ai/2026-12-04-wondelai-skills-product-and-startup-books-as-claude-skills.md) `[verified]` — The open-source wondelai/skills repo turns product books (The Mom Test, Jobs to Be Done, Inspired, Lean Startup, Sprint, Hooked, Tiny Habits, Lean Analytics, Continuous Discovery Habits) into Claude skills you can use to test an idea before building it. *Use when: validating a side-project or app idea before building; planning customer interviews; working on retention or onboarding; choosing a metric to track for a product.* `claude, skills, product-management, startups, mom-test, lean-startup, jobs-to-be-done, retention, plugins`
 - [Why coding agents like Claude Code dropped RAG for agentic search (glob, grep, read)](notes/ai/2026-12-04-why-coding-agents-use-agentic-search-instead-of-rag.md) `[verified]` — A walk-through of why a vector index fails for code (stale index, split functions, similarity instead of exact references, security review) and why grep-read-follow loops won, plus the new costs - context bloat handled by subagents, more tokens, slower first answers. *Use when: deciding whether to build RAG or a vector index for a codebase or coding assistant; explaining how Claude Code finds code; designing retrieval for an internal agent.* `rag, agentic-search, claude-code, retrieval, embeddings, subagents, context, explainer`

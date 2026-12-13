@@ -1,6 +1,6 @@
 ---
 name: agent-instructions-authoring
-description: Writes, structures and trims CLAUDE.md and AGENTS.md files and harness verification rules for Claude Code and other coding agents. Use when writing a new project's CLAUDE.md or AGENTS.md, reviewing what /init generated, pruning an overgrown CLAUDE.md, applying Karpathy's four coding principles or Anthropic's Claude 5 context-engineering rules, stopping an agent from guessing, over-engineering or declaring "done" too early, or adding verifier-first completion gates. For model splits and token costs, see token-budget; for reusable SKILL.md packages, see skill-authoring-audit.
+description: Writes, structures and trims CLAUDE.md and AGENTS.md files and harness verification rules for Claude Code and other coding agents. Use when writing a new project's CLAUDE.md or AGENTS.md, reviewing what /init generated, pruning an overgrown CLAUDE.md, applying Karpathy's four coding principles or Anthropic's Claude 5 context-engineering rules, running /doctor prompt-audit to find rules a newer model has outgrown, stopping an agent from guessing, over-engineering or declaring "done" too early, or adding verifier-first completion gates. For model splits and token costs, see token-budget; for reusable SKILL.md packages, see skill-authoring-audit.
 ---
 
 # Author and Trim CLAUDE.md and Agent Harnesses
@@ -12,6 +12,7 @@ Write lean `CLAUDE.md` and `AGENTS.md` files that keep frontier coding models sh
 **Use when:**
 - Creating a `CLAUDE.md` or `AGENTS.md` for a new or existing codebase.
 - Trimming a bloated `CLAUDE.md` that repeats obvious rules or stores stale session memories.
+- Auditing an existing setup after a model upgrade, when Claude feels slow, expensive or over-cautious.
 - Stopping an agent from guessing, over-engineering, editing unrelated code, or declaring victory early.
 - Adding verifier-first completion gates or HTML explanation rules.
 
@@ -32,6 +33,19 @@ Per Anthropic's Claude 5-era context-engineering guidance, over-constraining str
 3. **Give judgment and clean interfaces, not rule dumps or few-shot examples**: state intent, boundaries, and tool schemas clearly; avoid repeating instructions across tool descriptions and `CLAUDE.md`.
 4. **Leave session learnings to Auto Memory**: let Claude write discoveries to its project `MEMORY.md` (managed with `/memory`) instead of cluttering `CLAUDE.md` with manual `#` notes.
 5. **Run the line-by-line deletion test**: ask *"Would a strong model behave worse without this line?"* If no, delete it. Claude Code's memory docs suggest keeping each `CLAUDE.md` under 200 lines; move rules that matter only for part of the codebase into path-scoped `.claude/rules/` files.
+
+### 1b. Audit an existing setup with `/doctor prompt-audit`
+
+Built-in since Claude Code 2.1.283 (alias `/checkup prompt-audit`). It reads `CLAUDE.md`, `AGENTS.md`, rules, skills and subagents and reports stale facts, contradictions and wording written for older models, with a proposed diff. Nothing changes until you accept an edit. Plain `/doctor` checks the installation instead.
+
+1. Run `/doctor prompt-audit` in the project, and once for `~/.claude`. Pass a path to audit one file or skill.
+2. Go through the suggestions one at a time. Typical outdated habits it targets:
+   - step-by-step scripts where a goal plus "what a correct result looks like" would do;
+   - forced subagents, or a reviewer after every step (review the end result instead);
+   - "double-check your work" and "think step by step" lines;
+   - IMPORTANT / MUST / CRITICAL tags (use the effort setting, or give a one-line reason);
+   - no stated budget (time, usage or tokens), which makes the model overly cautious.
+3. Keep every rule that carries a reason the model cannot infer: security, approvals, deploy steps, private-data limits. The audit cannot reliably tell those from outdated rules.
 
 ### 2. Add behavioral guardrails (Karpathy's four principles)
 
@@ -94,6 +108,7 @@ One source tip is "strong model plans, cheaper model executes". Configure that i
 - **Auto Memory caps (as of 2026-12-06)**: Claude Code loads up to the first 200 lines or 25 KB of `MEMORY.md` at session start; keep persistent project truths in `CLAUDE.md` and toggle Auto Memory via `/memory`. The old `#` shortcut for appending notes to `CLAUDE.md` is no longer the recommended route (per the Claude 5 context-engineering post).
 - **Unpublished snippets**: one source video did not show its `settings.json` or full `CLAUDE.md`; the verifier rule above is a paraphrase, not the creator's text.
 - **Cost of cross-agent review**: keeping a second coding subscription adds cost; a pay-as-you-go API or free tier may be enough for occasional reviews.
+- **Prompt-audit cost figures are second-hand (as of 2026-12-13)**: the per-habit numbers quoted in the source video (+55% cost for forced subagents, +89% for per-step reviewers, +23% for "double-check") were not checked against Anthropic's original post; treat them as unverified. The "80% of the system prompt cut with no loss" claim refers to Anthropic's own coding evals.
 - **"Never read the code" is a slogan**: even with HTML explanations and verifier suites, review diffs before shipping to production.
 
 ## Credits
@@ -102,3 +117,4 @@ One source tip is "strong model plans, cheaper model executes". Configure that i
 - Andrej Karpathy's four principles skill: video by `@techie007.dev` (https://www.instagram.com/reel/DZQtxtsT_ED/); repo: [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
 - New rules of context engineering (Claude 5): video by `@therobertta` (https://www.instagram.com/reel/DbtN_PdkdcV/); post by Thariq Shihipar: [The new rules of context engineering for Claude 5 generation models](https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models)
 - Minimal five-tip setup (model split, HTML explanations, verifiers, cross-agent review): video by `@techie007.dev` (https://www.instagram.com/reel/DgVxD_RyVY9/); docs: [Claude Code Memory](https://code.claude.com/docs/en/memory), [Model configuration](https://code.claude.com/docs/en/model-config), [Advisor](https://code.claude.com/docs/en/advisor)
+- Ten outdated habits and `/doctor prompt-audit`: video by `@chase.h.ai` (https://www.instagram.com/reel/DgysXjqAazw/); sources: [Claude Code 2.1.283 changes (Classmethod)](https://dev.classmethod.jp/articles/20260924-cc-updates-v2-1-283/), [How to audit your CLAUDE.md with /doctor prompt-audit](https://flaviocopes.com/claude-code-prompt-audit/), [Anthropic: the new rules of context engineering](https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models)

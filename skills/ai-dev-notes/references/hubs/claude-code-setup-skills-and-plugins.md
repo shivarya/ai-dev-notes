@@ -27,6 +27,7 @@ The accuracy column comes from each note's review.
 | ccstatusline | status bar with model, context left, cost | verified | [note](../notes/learning/2026-03-30-claude-code-status-bar-ccstatusline.md) |
 | November 2026 features | install as app, MCP skills and tasks, Code Mode, /ship, Meetings | mostly-right | [note](../notes/ai/2026-11-27-ten-claude-upgrades-november-2026-roundup.md) |
 | Five-tip minimal setup | Opus orchestrates, HTML explanations, verifiers gate "done", two subscriptions, cross-agent review | mostly-right | [note](../notes/ai/2026-11-30-five-tip-claude-setup-model-split-html-explanations-verifiers-two-agents.md) |
+| /doctor prompt-audit | find CLAUDE.md, rules and skills the newer models have outgrown | mostly-right | [note](../notes/ai/2026-12-11-prompt-audit-ten-habits-that-make-claude-code-worse.md) |
 
 **Plugin and skill lists (overlapping)**
 

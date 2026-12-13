@@ -28,7 +28,7 @@
       "source": "./",
       "strict": false,
       "description": "Reviewed notes on AI and developer tools (Claude Code skills and plugins, agents, AI-built web design, local LLMs, RAG) as a Claude Code skill. Each note credits and links its source.",
-      "version": "2026.12.7",
+      "version": "2026.12.13",
       "skills": [
         "./skills/ai-dev-notes"
       ]
@@ -38,7 +38,7 @@
       "source": "./",
       "strict": false,
       "description": "Skills for working well with Claude Code: setup and core plugins, CLAUDE.md rules, session handoffs, token and usage budgets, finding and vetting third-party skills, writing your own skills, parallel agents in worktrees, spec-build-review loops, PR review and comment cleanup, and porting hot code to Rust.",
-      "version": "2026.12.7",
+      "version": "2026.12.13",
       "author": {
         "name": "shivarya",
         "url": "https://github.com/shivarya"
@@ -63,7 +63,7 @@
       "source": "./",
       "strict": false,
       "description": "Skills for AI-built visuals: making AI-generated UI look designed, DESIGN.md and Figma to code, diagrams, interactive HTML output, image and SVG editing, and video editing with Claude.",
-      "version": "2026.12.7",
+      "version": "2026.12.13",
       "author": {
         "name": "shivarya",
         "url": "https://github.com/shivarya"
@@ -84,7 +84,7 @@
       "source": "./",
       "strict": false,
       "description": "Skills for building and shipping software: frontend architecture and performance, website launch and security, browser and mobile QA, local LLMs, RAG document pipelines, open-source stack choices, public APIs and datasets, onboarding to unfamiliar repos, study and coding practice, learning roadmaps for system design, LLMs, RAG, agents, ML and cloud security, Windows dev setup, home Wi-Fi diagnosis, and Android TV debloating.",
-      "version": "2026.12.7",
+      "version": "2026.12.13",
       "author": {
         "name": "shivarya",
         "url": "https://github.com/shivarya"
@@ -112,7 +112,7 @@
       "source": "./",
       "strict": false,
       "description": "Skills for text and judgement: writing that does not read as AI-generated, and pressure-testing decisions and product ideas with structured advisors and product frameworks.",
-      "version": "2026.12.7",
+      "version": "2026.12.13",
       "author": {
         "name": "shivarya",
         "url": "https://github.com/shivarya"

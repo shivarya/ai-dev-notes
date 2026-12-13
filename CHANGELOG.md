@@ -2,6 +2,13 @@
 
 One entry per update of the published notes.
 
+## 2026.12.13 (2026-12-13)
+
+Added 1:
+- Ten Claude Code habits that make newer models worse, and /doctor prompt-audit to find them
+
+Updated skills: agent-instructions-authoring
+
 ## 2026.12.7 (2026-12-07)
 
 Added skills: learning-roadmaps

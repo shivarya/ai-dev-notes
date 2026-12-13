@@ -26,6 +26,7 @@ The accuracy column comes from each note's review.
 | OmniRoute, Claude Mem, Headroom | fallback gateway, memory, context compression | mostly-right | [note](../notes/ai/2026-08-04-five-claude-code-plugins-omniroute-claude-mem-headroom.md) |
 | OmniRoute, Headroom, Task Observer | same tools, shorter list | mostly-right | [note](../notes/ai/2026-08-05-three-claude-code-skills-omniroute-headroom-task-observer.md) |
 | Code Mode / programmatic tool calling | why big MCP tool lists eat context; worked 190K to 17K example; Claude Code's experimental Code Mode | verified | [note](../notes/ai/2026-11-20-cloudflare-code-mode-and-programmatic-tool-calling.md) |
+| Prompt audit | drop forced subagents, per-step reviewers and MUST tags that add cost with no gain | mostly-right | [note](../notes/ai/2026-12-11-prompt-audit-ten-habits-that-make-claude-code-worse.md) |
 
 ## Overlaps and conflicts
 
