@@ -3,7 +3,7 @@ title: Hub - Claude Code setup, skills and plugins
 summary: Compares the Claude Code skills, plugins and setup kits saved across many list reels, with one recommended starting set.
 tags: [hub, claude-code, skills, plugins, setup]
 use_when: setting up Claude Code in a new project; choosing which skills or plugins to install; asked which Claude Code add-ons are worth it
-updated: 2026-12-06
+updated: 2026-12-24
 ---
 ## Start here
 
@@ -27,7 +27,8 @@ The accuracy column comes from each note's review.
 | ccstatusline | status bar with model, context left, cost | verified | [note](../notes/learning/2026-03-30-claude-code-status-bar-ccstatusline.md) |
 | November 2026 features | install as app, MCP skills and tasks, Code Mode, /ship, Meetings | mostly-right | [note](../notes/ai/2026-11-27-ten-claude-upgrades-november-2026-roundup.md) |
 | Five-tip minimal setup | Opus orchestrates, HTML explanations, verifiers gate "done", two subscriptions, cross-agent review | mostly-right | [note](../notes/ai/2026-11-30-five-tip-claude-setup-model-split-html-explanations-verifiers-two-agents.md) |
-| /doctor prompt-audit | find CLAUDE.md, rules and skills the newer models have outgrown | mostly-right | [note](../notes/ai/2026-12-11-prompt-audit-ten-habits-that-make-claude-code-worse.md) |
+| /doctor prompt-audit, /claude-api prompt-audit | find CLAUDE.md, rules and skills the newer models have outgrown; harness-audit for your own agent code | mostly-right | [note](../notes/ai/2026-12-11-prompt-audit-ten-habits-that-make-claude-code-worse.md) |
+| /code-review --stack + deny rules (2.1.352) | review stacked branches in one run; move must-never-break rules from CLAUDE.md into deny rules and hooks | verified | [note](../notes/ai/2026-12-18-claude-code-2-1-352-code-review-stack-and-rules-into-settings.md) |
 
 **Plugin and skill lists (overlapping)**
 
@@ -41,6 +42,7 @@ The accuracy column comes from each note's review.
 | Chief of Staff, Anatomy, Teach, Marketing Psychology, Last 30 Days | less common skills; Teach is good for learning | mostly-right | [note](../notes/ai/2026-10-15-five-lesser-known-claude-skills.md) |
 | REA, Ponytail, Humanizer, Onyx, Scrapling, Diagram Design and more | ten repos, one purpose each | mostly-right | [note](../notes/ai/2026-11-03-ten-github-repos-to-power-up-claude.md) |
 | wondelai/skills | product and startup books as skills (Mom Test, Lean Startup, Hooked, Lean Analytics) | verified | [note](../notes/ai/2026-12-04-wondelai-skills-product-and-startup-books-as-claude-skills.md) |
+| Perplexity, Firecrawl, PostHog, Playwright, Composio | five MCP connectors: live research, scraping, analytics, browser control, many apps at once | verified | [note](../notes/ai/2026-12-18-five-mcp-connectors-perplexity-firecrawl-posthog-playwright-composio.md) |
 
 **Workflow skills**
 
@@ -61,10 +63,11 @@ The accuracy column comes from each note's review.
 | Role-research skill | Research mode on your job, saved as a skill and refreshed on a schedule | verified | [note](../notes/ai/2026-11-03-research-your-own-role-then-turn-it-into-a-claude-skill.md) |
 | /delete-comment (Matt Pocock) | sort and remove code comments; decisions to ADRs | mostly-right | [note](../notes/ai/2026-12-01-matt-pocock-delete-code-comments-prompt-and-the-catch.md) |
 | fast-anything | profile an app; agent ports only the slow functions to Rust, verified by replay | mostly-right | [note](../notes/ai/2026-12-02-fast-anything-port-slow-functions-to-rust-with-a-coding-agent.md) |
+| Day Trader skill | 11 trading skills with approval gates and a Time Machine replay (US stocks only, paper by default) | verified | [note](../notes/ai/2026-11-16-day-trader-skill-eleven-claude-skills-time-machine.md) |
 
 ## Overlaps and conflicts
 
-- Superpowers and Context7 each appear in 2-3 different lists; Playwright in 10 notes. Repeated recommendation by different creators is a reasonable signal.
+- Superpowers and Context7 each appear in 2-3 different lists; Playwright in 11 notes. Repeated recommendation by different creators is a reasonable signal.
 - dotclaude and the official plugins both add review agents and safety hooks; pick one approach per project to avoid duplicate hooks.
 - "Five skills for beginners" lists are mostly the same pitch; the find-skills route makes them less necessary.
 - Humanizer (in the ten-repos note) and the build-your-own Signs-of-AI-writing skill do the same job; install one, not both.

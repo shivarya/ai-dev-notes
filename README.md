@@ -1,12 +1,12 @@
 # ai-dev-notes
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Notes](https://img.shields.io/badge/notes-153-blue) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![Updated](https://img.shields.io/badge/reviewed-2026--12--13-green)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Notes](https://img.shields.io/badge/notes-162-blue) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![Updated](https://img.shields.io/badge/reviewed-2026--12--24-green)
 
 Reviewed notes on AI and developer tools: Claude Code skills and plugins, agent workflows, AI-built web design, local LLMs, RAG, and developer learning material. They are packaged as a **Claude Code skill**, so Claude can look things up while you work.
 
 Each note summarises a short public video from a creator and links back to it. Every note was then checked against primary sources such as the official repo, docs or maker's page. Only notes that held up and are worth using are here.
 
-**153 notes** (93 ai, 49 learning, 11 tips) and **6 topic hubs**. Last reviewed 2026-12-13.
+**162 notes** (101 ai, 49 learning, 12 tips) and **6 topic hubs**. Last reviewed 2026-12-24.
 
 ## Install
 
@@ -50,7 +50,7 @@ Hand-written Claude Code skills, grouped into plugins by area. Add the marketpla
 | [coding-agent-bootstrap](skills/coding-agent-bootstrap/SKILL.md) | coding-agent-workflow | Bootstraps a new Claude Code environment with starter plugins from Anthropic's official marketplace, agent skill packs, MCP servers, developer CLIs and .claude folder kits. |
 | [agent-instructions-authoring](skills/agent-instructions-authoring/SKILL.md) | coding-agent-workflow | Writes, structures and trims CLAUDE.md and AGENTS.md files and harness verification rules for Claude Code and other coding agents. |
 | [session-handoff](skills/session-handoff/SKILL.md) | coding-agent-workflow | Resets degraded Claude Code sessions cleanly with a six-part HANDOFF.md file plus /clear instead of a lossy /compact, and reduces context-switching attention residue while Claude works. |
-| [token-budget](skills/token-budget/SKILL.md) | coding-agent-workflow | Measures, monitors, and reduces Claude Code token burn and usage-limit consumption using built-in commands (/usage, /context, /clear), model splitting (/advisor, CLAUDE_CODE_SUBAGENT_MODEL), Code Mode, status bars, and token-saving add-ons (RTK, Graphify, Ponytail, Headroom, OmniRoute). |
+| [token-budget](skills/token-budget/SKILL.md) | coding-agent-workflow | Measures, monitors, and reduces Claude Code token burn and usage-limit consumption using built-in commands (/usage, /context, /clear), model splitting (/advisor, CLAUDE_CODE_SUBAGENT_MODEL), Code Mode, status bars, and token-saving add-ons (RTK, Graphify, SpannerCG, Ponytail, Headroom, OmniRoute). |
 | [skill-discovery-vetting](skills/skill-discovery-vetting/SKILL.md) | coding-agent-workflow | Finds, security-vets, and safely installs third-party Claude Code skills and plugins using built-in templates, skills.sh, find-skills, skills.sh/audits, and manual SKILL.md review. |
 | [skill-authoring-audit](skills/skill-authoring-audit/SKILL.md) | coding-agent-workflow | Authors, evaluates, and audits Agent Skills (SKILL.md and references) against Anthropic's authoring best practices, turns role research into skills with skill-creator, and measures skill lift on smaller models with Hugging Face upskill. |
 | [multi-agent-worktrees](skills/multi-agent-worktrees/SKILL.md) | coding-agent-workflow | Orchestrates parallel coding agents with Git worktree isolation, shared task boards, single-agent playbooks, and multi-agent harnesses. |

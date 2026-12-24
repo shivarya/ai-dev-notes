@@ -3,7 +3,7 @@ title: Hub - learning AI (courses, lectures, papers) and RAG
 summary: One place for the saved AI learning material (free courses, Maven lectures, reading lists, papers) and the RAG-specific notes, with a suggested order.
 tags: [hub, learning, courses, research-papers, rag, maven, machine-learning]
 use_when: planning what AI or ML material to study next; starting a RAG project; asked for AI courses, papers or lectures
-updated: 2026-12-06
+updated: 2026-12-24
 ---
 ## Start here
 
@@ -26,6 +26,7 @@ The accuracy column comes from each note's review.
 | CS229, CS231n, CUDA path | senior ML engineer prep | mostly-right | [note](../notes/learning/2025-09-19-machine-learning-engineer-prep-cs229-cs231n-cuda.md) |
 | Karpathy's four output formats | learn with ASD-STE100 text, diagrams, HTML, video | mostly-right | [note](../notes/ai/2026-11-22-karpathy-four-ways-to-get-clearer-llm-output-ste100-diagrams-html-video.md) |
 | Awesome LLM Apps | runnable agent and RAG examples | verified | [note](../notes/learning/2025-11-23-awesome-llm-apps-github-repo.md) |
+| Productive-struggle techniques | retrieval, spacing, generation and reflection; make the AI quiz you instead of explaining | verified | [note](../notes/ai/2026-12-08-four-learning-techniques-productive-struggle-vs-llm-fluency.md) |
 
 **RAG and retrieval**
 

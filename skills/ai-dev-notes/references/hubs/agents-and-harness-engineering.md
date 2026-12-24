@@ -3,7 +3,7 @@ title: Hub - agents, multi-agent setups and harness engineering
 summary: Compares the saved material on building and running AI agents, from learning resources to multi-agent coding setups and their risks.
 tags: [hub, agents, harness-engineering, multi-agent, context-engineering]
 use_when: building an AI agent or long-running coding agent; running several Claude Code agents in parallel; designing agent memory, context or approval flows
-updated: 2026-12-06
+updated: 2026-12-24
 ---
 ## Start here
 
@@ -32,6 +32,7 @@ The accuracy column comes from each note's review.
 | Shared cloud file system | one live folder for people, agents and sandboxes (Durable Object + R2) | mostly-right | [note](../notes/ai/2026-10-08-shared-cloud-file-system-for-agents-and-teammates.md) |
 | mobile-agent-testers | 20 Claude Code agents test an app on simulated phones | verified | [note](../notes/ai/2026-11-24-mobile-agent-testers-claude-code-agents-test-app-on-20-phones.md) |
 | Approval fatigue | why rubber-stamping agent prompts fails | mostly-right | [note](../notes/ai/2026-09-28-human-in-the-loop-approval-fatigue.md) |
+| Auto mode + deny rules | in Anthropic's test people caught 14% of planted dangerous commands, auto mode 89%; hard limits go in deny rules and hooks | verified | [note](../notes/ai/2026-12-18-claude-code-2-1-352-code-review-stack-and-rules-into-settings.md) |
 | Eight layers around an LLM | production checklist for a company assistant | mostly-right | [note](../notes/ai/2026-10-28-eight-layers-around-an-llm-for-company-ai.md) |
 | Make/Zapier vs n8n vs Python | choosing an automation level | mostly-right | [note](../notes/learning/2025-12-11-three-levels-of-ai-automation-make-n8n-python.md) |
 

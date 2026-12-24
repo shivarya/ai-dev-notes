@@ -65,7 +65,15 @@ Pick one motion-graphics path based on your footage and goal (see **Options comp
 
 ### 2. Optional: derive a style sheet from reference reels
 
-If you want repeatable pacing, fonts, and caption placement, place 3–5 reference clips in `references/` (if using `yt-dlp`, download only clips you have rights to reuse) and ask Claude to analyze cuts, typography, caption timing, and music cues into a markdown style sheet for your approval before editing.
+If you want repeatable pacing, fonts, and caption placement, place 3–5 reference clips in `references/` (if using `yt-dlp`, download only clips you have rights to reuse) and ask Claude to analyze cuts, typography, caption timing, and music cues into a markdown style sheet for your approval before editing. Save the approved sheet where the agent always loads it (a project `CLAUDE.md` section, or a rule in Google Antigravity) so every new reel follows it without re-prompting.
+
+**No footage yet?** The same folder can make a reel from a topic: generate a voiceover with the free, unofficial `edge-tts` package (it uses Microsoft Edge's online voices, so it can break if Microsoft changes the service), then build visuals to match.
+
+```bash
+pip install edge-tts
+edge-tts --list-voices
+edge-tts --voice en-US-AriaNeural --text "Your script here" --write-media raw-footage/voiceover.mp3 --write-subtitles raw-footage/voiceover.srt
+```
 
 ### 3. Extract word-level timestamps with Whisper
 
@@ -115,3 +123,4 @@ Review and adjust every row first, then have Claude build from the approved tabl
 - Storyboard-first Remotion, Whisper, and FFmpeg workflow: video by `@chandlerintelligence` (https://www.instagram.com/reel/De8SPjEAuV0/); docs: [Remotion AI & video matting](https://www.remotion.dev/docs/video-matting-guide), [Adithyan toolchain](https://www.adithyan.io/blog/codex-text-effects-toolchain)
 - `/effects` talking-head overlay skill: video by `@david_knowsai` (https://www.instagram.com/reel/DfdHrHOKwO9/); repo: [Vibha-Ramprakash/claude-video-effects](https://github.com/Vibha-Ramprakash/claude-video-effects)
 - Claude Desktop Code tab + HyperFrames Reel editor: video by `@devatalks_ai` (https://www.instagram.com/reel/Df6VWK9hPZJ/); repo: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- Topic-to-reel variant with an Edge TTS voiceover and a saved style rule: video by `@life.with.akshat_` (https://www.instagram.com/reel/Dg3OPT3BhbL/); package: [rany2/edge-tts](https://github.com/rany2/edge-tts)

@@ -3,7 +3,7 @@ title: Hub - Claude Code tokens, cost and usage limits
 summary: Compares every saved tip and tool for spending fewer tokens and staying under Claude Code usage limits, from free habits to add-ons.
 tags: [hub, claude-code, tokens, usage-limits, cost, context]
 use_when: hitting Claude Code usage limits; sessions feel expensive or context fills up; deciding whether a token-saving plugin is worth installing
-updated: 2026-12-06
+updated: 2026-12-24
 ---
 ## Start here
 
@@ -21,6 +21,7 @@ The accuracy column comes from each note's review.
 | claude-token-counter | token use and list-price cost per model from transcripts | mostly-right | [note](../notes/ai/2026-06-18-claude-token-counter-fable-5-cost-check.md) |
 | ccstatusline | always-visible context and cost | verified | [note](../notes/learning/2026-03-30-claude-code-status-bar-ccstatusline.md) |
 | Graphify | knowledge graph of the repo instead of re-reading files | mostly-right | [note](../notes/ai/2026-06-11-graphify-codebase-knowledge-graph-for-claude-code.md) |
+| SpannerCG | Google Cloud code graph over MCP; Google reports up to 50% fewer tokens and 65% fewer tool calls on big repos | verified | [note](../notes/ai/2026-12-22-spannercg-code-graph-mcp-for-coding-agents.md) |
 | Ponytail, Graphify, RTK, UI UX Pro Max | four add-ons with install commands | mostly-right | [note](../notes/ai/2026-11-14-four-token-saving-claude-code-plugins-ponytail-graphify-rtk-ui-ux-pro-max.md) |
 | Ponytail | reuse existing code, write less (benchmarks disputed) | verified | [note](../notes/ai/2026-06-21-ponytail-claude-code-skill-benchmarked-with-opus.md) |
 | OmniRoute, Claude Mem, Headroom | fallback gateway, memory, context compression | mostly-right | [note](../notes/ai/2026-08-04-five-claude-code-plugins-omniroute-claude-mem-headroom.md) |
@@ -30,6 +31,7 @@ The accuracy column comes from each note's review.
 
 ## Overlaps and conflicts
 
+- Graphify and SpannerCG both give the agent a code graph instead of file searches. Graphify is a local skill; SpannerCG is Google's MCP server backed by Spanner (Spanner Omni in Docker for one machine). Try one on a large repo before adding both.
 - OmniRoute and Headroom appear in two lists by different creators; the 08-04 note is the fuller one.
 - Graphify appears in 5 notes, which makes it the most-repeated token saver.
 - Dario and OmniRoute route around plan limits or billing; check Anthropic's terms before relying on them.

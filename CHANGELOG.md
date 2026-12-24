@@ -2,6 +2,25 @@
 
 One entry per update of the published notes.
 
+## 2026.12.24 (2026-12-24)
+
+Added 9:
+- ai-job-search, an open-source Claude Code framework that finds jobs, ranks fits and tailors your CV
+- Day Trader skill, 11 open-source Claude skills for day trading with a Time Machine that replays a trade 10,000 times
+- Why fluent AI answers feel like learning but aren't, and four "productive struggle" techniques that work (retrieval, spacing, generation, reflection)
+- Claude can now build home-screen widgets on iPhone, iPad and Android from a description or a photo (beta)
+- Claude Code 2.1.352 adds /code-review --stack, and the advice to move must-never-break rules out of CLAUDE.md into deny rules and hooks
+- Five MCP connectors a creator recommends adding to Claude - Perplexity, Firecrawl, PostHog, Playwright and Composio
+- Two rules for prompting image and video models - put what matters first, and use the words real captions use
+- SpannerCG, Google Cloud's open-source code graph that coding agents query over MCP instead of searching files
+- NSE's own MCP server lets Claude read National Stock Exchange of India market data
+
+Updated 2:
+- Build a free AI reel editor in the Claude desktop app (HyperFrames, FFmpeg, Whisper, yt-dlp)
+- Ten Claude Code habits that make newer models worse, and /doctor prompt-audit to find them
+
+Updated skills: agent-instructions-authoring, ai-video-editing, token-budget
+
 ## 2026.12.13 (2026-12-13)
 
 Added 1:

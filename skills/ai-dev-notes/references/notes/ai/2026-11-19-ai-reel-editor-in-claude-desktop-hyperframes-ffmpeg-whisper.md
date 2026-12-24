@@ -1,13 +1,14 @@
 ---
 title: Build a free AI reel editor in the Claude desktop app (HyperFrames, FFmpeg, Whisper, yt-dlp)
 summary: A four-step setup for editing Reels with Claude Code in the desktop app - one project folder, four free tools, a style sheet learned from 3-5 reference reels, then drop footage and prompt.
-tags: [claude-code, video-editing, reels, hyperframes, ffmpeg, whisper, yt-dlp, claude-desktop, workflow]
+tags: [claude-code, antigravity, video-editing, reels, hyperframes, ffmpeg, whisper, edge-tts, yt-dlp, claude-desktop, workflow]
 source_url: https://www.instagram.com/reel/Df6VWK9hPZJ/
+also_from: [https://www.instagram.com/reel/Dg3OPT3BhbL/]
 author: "@devatalks_ai"
 posted: 2026-11-19
-use_when: editing a reel or short video with Claude Code; setting up a reusable AI video-editing folder; wanting captions, cuts and motion graphics without an editing app
+use_when: making reels with Google Antigravity or Claude Code; editing a reel or short video with Claude Code; setting up a reusable AI video-editing folder; wanting captions, cuts and motion graphics without an editing app
 accuracy: verified
-reviewed: 2026-11-27
+reviewed: 2026-12-24
 ---
 
 ## TL;DR
@@ -27,3 +28,11 @@ Related saved note with a deeper version of the same idea (storyboard first, Rem
 ## Filled in from research
 - **HyperFrames** is HeyGen's open-source HTML-to-video framework (Apache 2.0): [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes). In Claude Code: `npx skills add heygen-com/hyperframes` (or enable it via `/plugin` marketplaces), then `/hyperframes` to author compositions and `/hyperframes-cli` for init, lint, preview, render. Manual: `npx hyperframes init my-video`, then `npx hyperframes preview`. A Claude connector also exists ([claude.com/connectors](https://claude.com/connectors/hyperframes-heygen)). Review: [DEV](https://dev.to/andrew-ooo/hyperframes-review-heygens-html-to-video-for-ai-agents-170i).
 - The creator's own prompt guide was not read (it sits behind the DM or the link-in-bio page).
+
+## Update 2026-12-15 (from @life.with.akshat_, Google Antigravity version)
+A second reel ([Dg3OPT3BhbL](https://www.instagram.com/reel/Dg3OPT3BhbL/)) runs the same idea in **Google Antigravity** instead of Claude, and makes reels from a topic rather than editing footage:
+1. Open Google Antigravity (free; the free plan has a weekly limit, so start with short reels).
+2. Let it install four free tools, approving each command: **HyperFrames** (motion graphics), **FFmpeg** (cuts), **Whisper** (captions), **Edge TTS** (voiceover; the creator notes it is unofficial, built on Microsoft's voices).
+3. Drop 3 reels you like into a folder; it breaks down their transitions, animations and sound design, writes one style sheet and saves it as a **rule**, so every reel follows it.
+4. Drop a voiceover or a topic, type one prompt, check the live preview, then render. No timeline editing.
+The creator says the tools work but admits not running the whole flow on the free plan. The "4 free tools, 3 prompts, 1 rule" pack is gated behind commenting "ENGINE" (not read; the only public comment is someone typing the keyword).

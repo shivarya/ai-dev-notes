@@ -1,6 +1,6 @@
 ---
 name: token-budget
-description: Measures, monitors, and reduces Claude Code token burn and usage-limit consumption using built-in commands (/usage, /context, /clear), model splitting (/advisor, CLAUDE_CODE_SUBAGENT_MODEL), Code Mode, status bars, and token-saving add-ons (RTK, Graphify, Ponytail, Headroom, OmniRoute). Use when hitting Claude Code usage limits, asking "why is Claude Code so expensive" or "where did my tokens go", diagnosing bloated sessions, cutting MCP tool overhead or noisy shell output, or configuring a cheaper model split (Sonnet main, Opus advisor, Haiku subagents, opusplan). For saving task state before /clear, see session-handoff.
+description: Measures, monitors, and reduces Claude Code token burn and usage-limit consumption using built-in commands (/usage, /context, /clear), model splitting (/advisor, CLAUDE_CODE_SUBAGENT_MODEL), Code Mode, status bars, and token-saving add-ons (RTK, Graphify, SpannerCG, Ponytail, Headroom, OmniRoute). Use when hitting Claude Code usage limits, asking "why is Claude Code so expensive" or "where did my tokens go", diagnosing bloated sessions, cutting MCP tool overhead or noisy shell output, or configuring a cheaper model split (Sonnet main, Opus advisor, Haiku subagents, opusplan). For saving task state before /clear, see session-handoff.
 ---
 
 # Claude Code Token Budget
@@ -96,6 +96,13 @@ Pick only the mechanism that matches your bottleneck:
   graphify install
   ```
   Inside Claude Code, run `/graphify .` to build the graph (`graphify-out/`), then query with `/graphify query "<question>"` or `/graphify path A B` (same verbs on the CLI). Use `graphify install --project` for a per-repo install. Optional git auto-rebuild: `graphify hook install` (`graphify hook status` / `graphify hook uninstall`).
+- **Large repos the agent keeps searching (`SpannerCG`, Google Cloud, MIT):** indexes a repo once into a graph of symbols and relationships (calls, imports, extends) and serves it over MCP to Claude Code, Codex or Antigravity. Google reports up to 50% fewer tokens and 65% fewer tool calls in its own A/B tests; independent results are mixed. Needs Node.js 22.16+. Before installing, check the official repo or docs and get the user's OK.
+  ```bash
+  claude plugin marketplace add cloudspannerecosystem/spannercg
+  claude plugin install spannercg@spannercg
+  # then ask "Set up SpannerCG" or run /spannercg:spannercg-setup
+  ```
+  Without a Google Cloud project, run Spanner Omni in Docker (the README's command uses `--network host`; about 4 GB RAM per vCPU), then `spannercg setup --backend omni`, and in the repo `spannercg census` and `spannercg index --store-source`. The README documents this local route for Linux and macOS only. Measure with `/usage` on the same task with and without it.
 - **Over-engineered or duplicate code (`Ponytail`):** Prompts Claude to reuse stdlib/existing code before writing new code. Before installing, check the official repo or docs and get the user's OK.
   ```text
   /plugin marketplace add DietrichGebert/ponytail
@@ -123,6 +130,7 @@ Pick only the mechanism that matches your bottleneck:
 | Experimental Code Mode / PTC | Batched script execution over tools | Workflows chaining many API/MCP calls | [Code Mode docs](https://code.claude.com/docs/en/code-mode) |
 | `RTK` | Filters noisy `Bash` output | Test suites, git diffs, and long CLI logs | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) |
 | `Graphify` | Codebase knowledge graph | Onboarding or navigating large multi-file repos | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
+| `SpannerCG` | Code graph served over MCP from Spanner (or local Spanner Omni) | Very large or multi-repo codebases, or a graph shared by a team | [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) |
 | `Ponytail` | Reuse-first coding prompt skill | Cutting verbose boilerplate in new features | [DietrichGebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | `Headroom` | Local proxy compressing history/tool I/O | Log-heavy loops tolerant of lossy compression | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) |
 | `OmniRoute` | Multi-provider fallback gateway | Non-sensitive work when Claude quota hits zero | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) |
@@ -147,4 +155,5 @@ Pick only the mechanism that matches your bottleneck:
 - Four token-saving plugins (Ponytail, Graphify, RTK): video by `@nathanhodgson.ai` (https://www.instagram.com/reel/DfuzWxQEg1d/); repo: https://github.com/rtk-ai/rtk
 - Code Mode & Programmatic Tool Calling: videos by `@duncanrogoff` (https://www.instagram.com/reel/Df9VMkRiml0/), `@rollins.io` (https://www.instagram.com/reel/DfChx__IAFC/), and `@virex.explains` (https://www.instagram.com/reel/DgAofynuows/); docs: https://code.claude.com/docs/en/code-mode, https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling, https://blog.cloudflare.com/code-mode-mcp/
 - Model split (Sonnet + Opus advisor + Haiku subagents): video by `@studyingwithjake` (https://www.instagram.com/reel/Dgis35ShrZf/); docs: https://code.claude.com/docs/en/advisor, https://code.claude.com/docs/en/model-config
+- SpannerCG code graph over MCP: video by `@moresaraev` (https://www.instagram.com/reel/DhQhY-iIaCD/); repo: https://github.com/cloudspannerecosystem/spannercg; post: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
 - Claude Code status bar (`ccstatusline`): video by `@brand.nat` (https://www.instagram.com/reel/DWgjvcFEiF4/); repo: https://github.com/sirmalloc/ccstatusline
