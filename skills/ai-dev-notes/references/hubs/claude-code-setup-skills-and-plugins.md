@@ -3,7 +3,7 @@ title: Hub - Claude Code setup, skills and plugins
 summary: Compares the Claude Code skills, plugins and setup kits saved across many list reels, with one recommended starting set.
 tags: [hub, claude-code, skills, plugins, setup]
 use_when: setting up Claude Code in a new project; choosing which skills or plugins to install; asked which Claude Code add-ons are worth it
-updated: 2026-12-24
+updated: 2026-12-26
 ---
 ## Start here
 
@@ -28,6 +28,7 @@ The accuracy column comes from each note's review.
 | November 2026 features | install as app, MCP skills and tasks, Code Mode, /ship, Meetings | mostly-right | [note](../notes/ai/2026-11-27-ten-claude-upgrades-november-2026-roundup.md) |
 | Five-tip minimal setup | Opus orchestrates, HTML explanations, verifiers gate "done", two subscriptions, cross-agent review | mostly-right | [note](../notes/ai/2026-11-30-five-tip-claude-setup-model-split-html-explanations-verifiers-two-agents.md) |
 | /doctor prompt-audit, /claude-api prompt-audit | find CLAUDE.md, rules and skills the newer models have outgrown; harness-audit for your own agent code | mostly-right | [note](../notes/ai/2026-12-11-prompt-audit-ten-habits-that-make-claude-code-worse.md) |
+| /claude-api line for Opus 5.6 | check an API app's prompts against Anthropic's guide | verified | [note](../notes/ai/2026-12-25-update-prompts-for-claude-opus-5-6-with-claude-api-skill.md) |
 | /code-review --stack + deny rules (2.1.352) | review stacked branches in one run; move must-never-break rules from CLAUDE.md into deny rules and hooks | verified | [note](../notes/ai/2026-12-18-claude-code-2-1-352-code-review-stack-and-rules-into-settings.md) |
 
 **Plugin and skill lists (overlapping)**
@@ -43,6 +44,8 @@ The accuracy column comes from each note's review.
 | REA, Ponytail, Humanizer, Onyx, Scrapling, Diagram Design and more | ten repos, one purpose each | mostly-right | [note](../notes/ai/2026-11-03-ten-github-repos-to-power-up-claude.md) |
 | wondelai/skills | product and startup books as skills (Mom Test, Lean Startup, Hooked, Lean Analytics) | verified | [note](../notes/ai/2026-12-04-wondelai-skills-product-and-startup-books-as-claude-skills.md) |
 | Perplexity, Firecrawl, PostHog, Playwright, Composio | five MCP connectors: live research, scraping, analytics, browser control, many apps at once | verified | [note](../notes/ai/2026-12-18-five-mcp-connectors-perplexity-firecrawl-posthog-playwright-composio.md) |
+| Colab MCP | run heavy GPU work in Google Colab from Claude Code | mostly-right | [note](../notes/ai/2026-12-24-google-colab-96gb-gpu-with-gemini-plan-and-colab-mcp.md) |
+| Obscura | lightweight headless browser for agents, over MCP | verified | [note](../notes/ai/2026-12-24-obscura-headless-browser-for-ai-agents.md) |
 
 **Workflow skills**
 
@@ -58,6 +61,7 @@ The accuracy column comes from each note's review.
 | Agent Reach | lets Claude read Reddit, X, YouTube links | verified | [note](../notes/tips/2026-09-30-agent-reach-lets-claude-read-reddit-and-x.md) |
 | Remotion + FFmpeg + Whisper | edit a whole video with Claude Code | verified | [note](../notes/ai/2026-10-26-editing-video-with-claude-code-remotion-ffmpeg.md) |
 | HyperFrames reel editor | reusable reel editor in Claude desktop | verified | [note](../notes/ai/2026-11-19-ai-reel-editor-in-claude-desktop-hyperframes-ffmpeg-whisper.md) |
+| OpenChatCut, OpenFilm, HyperFrames Studio | video editors with a timeline both you and Claude can edit | verified | [note](../notes/ai/2026-12-24-three-free-video-editors-for-claude-openchatcut-openfilm-hyperframes-studio.md) |
 | /effects | talking-head overlays | mostly-right | [note](../notes/ai/2026-11-07-claude-code-effects-skill-for-talking-head-video-overlays.md) |
 | Signs-of-AI-writing skill | build your own anti-AI-writing skill from Wikipedia (or install Humanizer) | verified | [note](../notes/ai/2026-12-05-anti-ai-writing-skill-from-wikipedia-signs-of-ai-writing.md) |
 | Role-research skill | Research mode on your job, saved as a skill and refreshed on a schedule | verified | [note](../notes/ai/2026-11-03-research-your-own-role-then-turn-it-into-a-claude-skill.md) |

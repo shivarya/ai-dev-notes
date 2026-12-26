@@ -2,6 +2,18 @@
 
 One entry per update of the published notes.
 
+## 2026.12.26 (2026-12-26)
+
+Added 5:
+- Use a 96 GB cloud GPU through Google Colab with a Google AI plan, driven by Claude Code
+- Obscura, a lightweight open-source headless browser for AI agents
+- Three free video editors to pair with Claude - OpenChatCut, OpenFilm and HyperFrames Studio
+- Update your app's prompts for Claude Opus 5.6 with one line from Anthropic's guide
+- Prism Download Manager, a free open-source alternative to IDM
+
+Updated 1:
+- Build a free AI reel editor in the Claude desktop app (HyperFrames, FFmpeg, Whisper, yt-dlp)
+
 ## 2026.12.24 (2026-12-24)
 
 Added 9:

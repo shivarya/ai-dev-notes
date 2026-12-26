@@ -36,3 +36,5 @@ A second reel ([Dg3OPT3BhbL](https://www.instagram.com/reel/Dg3OPT3BhbL/)) runs 
 3. Drop 3 reels you like into a folder; it breaks down their transitions, animations and sound design, writes one style sheet and saves it as a **rule**, so every reel follows it.
 4. Drop a voiceover or a topic, type one prompt, check the live preview, then render. No timeline editing.
 The creator says the tools work but admits not running the whole flow on the free plan. The "4 free tools, 3 prompts, 1 rule" pack is gated behind commenting "ENGINE" (not read; the only public comment is someone typing the keyword).
+
+Related: [Three free video editors to pair with Claude](2026-12-24-three-free-video-editors-for-claude-openchatcut-openfilm-hyperframes-studio.md) adds a visible timeline (HyperFrames Studio, OpenFilm, OpenChatCut).
