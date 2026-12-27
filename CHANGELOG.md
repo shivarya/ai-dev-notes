@@ -2,6 +2,13 @@
 
 One entry per update of the published notes.
 
+## 2026.12.27 (2026-12-27)
+
+Added 1:
+- Three free open-source Windows apps - rustyfiles (File Explorer), Kudu (cleaner and drivers) and Argus (Task Manager)
+
+Updated skills: windows-dev-setup
+
 ## 2026.12.26 (2026-12-26)
 
 Added 5:

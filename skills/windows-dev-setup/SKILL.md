@@ -1,6 +1,6 @@
 ---
 name: windows-dev-setup
-description: Cleans, inspects and customizes a Windows 10 or 11 developer workstation with Win11Debloat (bloatware, telemetry, Copilot/Recall; restore point first), System Informer or Sysinternals Process Explorer, Seelen UI and the VS Code Vibrancy Continued extension. Use when the user is setting up a fresh Windows PC and asks to "remove bloatware" or "debloat Windows", gets "file is in use by another program" and needs to find the locking process, wants a better Task Manager, wants a custom dock, top bar or tiling windows, or wants glass, acrylic or Mica transparency in VS Code or Cursor. For Wi-Fi or router tuning, see home-wifi-diagnosis; for Android TV debloating, see android-tv-setup.
+description: Cleans, inspects and customizes a Windows 10 or 11 developer workstation with Win11Debloat (bloatware, telemetry, Copilot/Recall; restore point first), System Informer, Process Explorer or Argus (30-day usage history), Kudu (junk files, drivers), rustyfiles (File Explorer replacement), Seelen UI and the VS Code Vibrancy Continued extension. Use when the user is setting up a fresh Windows PC and asks to "remove bloatware" or "debloat Windows", gets "file is in use by another program" and needs to find the locking process, wants a better Task Manager, asks what slowed the PC earlier, wants a faster File Explorer, wants a custom dock, top bar or tiling windows, or wants glass, acrylic or Mica transparency in VS Code or Cursor. For Wi-Fi or router tuning, see home-wifi-diagnosis; for Android TV debloating, see android-tv-setup.
 ---
 
 # Windows Developer Machine Setup and Utilities
@@ -12,6 +12,7 @@ Prepare a clean, debuggable Windows 10/11 development environment without breaki
 **Use when:**
 - Configuring a fresh Windows 11 installation and wanting to remove preinstalled apps, telemetry, Bing search integration, or Copilot/Recall clutter.
 - Diagnosing `"file in use by another program"` lock errors, inspecting full process command lines, checking per-process network connections, or checking component temperatures.
+- Finding out what was busy when the PC lagged earlier, cleaning junk files, updating drivers, or replacing a slow File Explorer.
 - Customizing the Windows 10/11 desktop with a dock, top status bar, widgets, or tiling window management.
 - Adding glass, acrylic, or Mica translucency to VS Code, VSCodium, or Cursor.
 
@@ -114,6 +115,30 @@ irm https://raw.githubusercontent.com/illixion/vscode-vibrancy-continued/main/sc
 curl -fsSL https://raw.githubusercontent.com/illixion/vscode-vibrancy-continued/main/scripts/restore.sh | bash
 ```
 
+### 5. Look back at a slowdown (`Argus`)
+
+Use this when the lag is already over; the tools in step 2 mainly show what is happening now. Needs Windows 10 22H2 or later.
+
+```powershell
+winget install --id Ray-lea.Argus -e
+```
+
+1. Leave it running in the tray. It records only while it runs and keeps 30 days by default.
+2. After the next slowdown, open **History**, pick a time range and click that moment on the chart to list the busiest processes.
+3. Treat the result as a clue, not a crash diagnosis. For a program that keeps hogging the CPU, add a rule that sets its priority or Efficiency mode at every start, or disable it under startup apps.
+
+### 6. Clean junk files and update drivers (`Kudu`, optional)
+
+```powershell
+winget install --id AdventDevelopmentInc.Kudu -e
+```
+
+Create a restore point first. Scan, read the list and deselect anything unfamiliar before deleting. Update drivers a few at a time so a bad one is easy to spot, and leave working drivers alone unless there is a reason to change them.
+
+### 7. Replace File Explorer (`rustyfiles`, optional)
+
+Download only from [gelenmedya/rustyfiles Releases](https://github.com/gelenmedya/rustyfiles/releases) or the project's [Scoop bucket](https://github.com/gelenmedya/scoop-rustyfiles). Try it alongside File Explorer before making it the default file manager. If Microsoft Defender flags the download, stop and let the user decide (see Caveats); do not turn Defender off.
+
 ## Options compared
 
 | Tool | What it is for | When to pick it | Official repo / docs |
@@ -121,6 +146,9 @@ curl -fsSL https://raw.githubusercontent.com/illixion/vscode-vibrancy-continued/
 | `Win11Debloat` | PowerShell script to remove Win 10/11 bloat & telemetry (MIT) | Setting up or cleaning a fresh Windows 10/11 machine | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) |
 | `Process Explorer` | Microsoft Sysinternals process, handle, and DLL inspector | Lightweight signed Windows 11+ debugging & handle search | [Microsoft Learn](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) |
 | `System Informer` | Open-source process, network, service & temp monitor (MIT) | Windows 10+ or needing deeper telemetry and graphs | [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer) |
+| `Argus` | Task manager with 30-day resource history (AGPL-3.0) | Finding what was busy at an earlier moment | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) |
+| `Kudu` | Junk cleaner, driver and software updater (MIT) | Reviewed clean-up without ads or bundled software | [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) |
+| `rustyfiles` | Fast file manager with tabs and dual panes (MIT) | Very large folders, mainly on Windows 11 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) |
 | `Seelen UI` | Customizable Windows dock, top bar, tiling & widgets (AGPL-3.0) | Replacing the default taskbar with a themed desktop shell | [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) |
 | `Vibrancy Continued` | Glass, acrylic, and Mica window effects for VS Code 1.95+ | Adding translucent styling to VS Code, VSCodium, or Cursor | [illixion/vscode-vibrancy-continued](https://github.com/illixion/vscode-vibrancy-continued) |
 
@@ -130,6 +158,9 @@ curl -fsSL https://raw.githubusercontent.com/illixion/vscode-vibrancy-continued/
 - **Process Explorer OS requirement & download safety (as of 2026-11-27)**: Microsoft Learn lists **Windows 11 or newer** for current Process Explorer builds; use System Informer on Windows 10. Download only from official Microsoft, `systeminformer.com`, or `winget` sources—never third-party mirrors.
 - **VS Code file patching (as of 2026-11-27)**: `Vibrancy Continued` modifies core editor files. `vscode_vibrancy.fixChecksums` suppresses the `"installation appears to be corrupt"` / `[Unsupported]` notice by default, but updates overwrite patches and require running **`Reload Vibrancy`** again.
 - **Seelen UI update lag & theme catalog (as of 2026-11-27)**: `winget` updates carry a 1–3 business day review window (`winget-pkgs`). The GitHub README does not document a standalone theme URL; themes and widgets are fetched through the app's resource menu and [seelen.io](https://seelen.io).
+- **rustyfiles is unsigned (as of 2026-12-27)**: the README says Defender may report it as a trojan, calls this a false positive, and says a code-signing certificate is still pending. It also warns of copycat sites (rustyfiles.org is not the project's) and that any message asking the user to paste a PowerShell command to install it is malware. It is tested less on Windows 10. Its speed figures are the project's own.
+- **Kudu deletes files by design (as of 2026-12-27)**: the project accepts no liability for data loss, so review every list first.
+- **Argus portable build (as of 2026-12-27)**: use the installed version if you enable its privileged service; the docs warn of a privilege-escalation risk when the portable file sits in a user-writable folder.
 
 ## Credits
 
@@ -137,3 +168,4 @@ curl -fsSL https://raw.githubusercontent.com/illixion/vscode-vibrancy-continued/
 - System Informer and Process Explorer: video by `@ufd_tech` (https://www.instagram.com/reel/DKdva77sShV/); docs: [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer), [systeminformer.com](https://systeminformer.com/), [Microsoft Learn: Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer)
 - Seelen UI desktop customizer: video by `@marcustechnology` (https://www.instagram.com/reel/DKkZYV3IkyO/); docs: [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI), [seelen.io](https://seelen.io)
 - Win11Debloat: video by `@cloudious7` (https://www.instagram.com/reel/DL8a7mNMNOO/); docs: [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat)
+- Argus, Kudu and rustyfiles: video by `@byvtsa` (https://www.instagram.com/reel/DhCd8qAoPvf/); docs: [Ray-lea/Argus](https://github.com/Ray-lea/Argus), [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu), [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)

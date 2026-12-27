@@ -1,12 +1,12 @@
 # ai-dev-notes
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Notes](https://img.shields.io/badge/notes-167-blue) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![Updated](https://img.shields.io/badge/reviewed-2026--12--26-green)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Notes](https://img.shields.io/badge/notes-168-blue) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![Updated](https://img.shields.io/badge/reviewed-2026--12--27-green)
 
 Reviewed notes on AI and developer tools: Claude Code skills and plugins, agent workflows, AI-built web design, local LLMs, RAG, and developer learning material. They are packaged as a **Claude Code skill**, so Claude can look things up while you work.
 
 Each note summarises a short public video from a creator and links back to it. Every note was then checked against primary sources such as the official repo, docs or maker's page. Only notes that held up and are worth using are here.
 
-**167 notes** (105 ai, 49 learning, 13 tips) and **6 topic hubs**. Last reviewed 2026-12-26.
+**168 notes** (106 ai, 49 learning, 13 tips) and **6 topic hubs**. Last reviewed 2026-12-27.
 
 ## Install
 
@@ -73,7 +73,7 @@ Hand-written Claude Code skills, grouped into plugins by area. Add the marketpla
 | [repo-onboarding](skills/repo-onboarding/SKILL.md) | dev-tools | Maps an unfamiliar public GitHub repository before cloning it, using Google Code Wiki's generated architecture overview, class and sequence diagrams, and grounded Gemini chat. |
 | [study-workflows](skills/study-workflows/SKILL.md) | dev-tools | Builds AI-assisted study and practice routines with Gemini Notebook (formerly NotebookLM) study guides, flashcards and audio or video overviews, a Perplexity 20-link crash course, the ChatGPT Projects "echo technique", and coding practice with Exercism, the staying.fun code visualiser and Elevator Saga. |
 | [learning-roadmaps](skills/learning-roadmaps/SKILL.md) | dev-tools | Builds an ordered, mostly free learning path for a software or AI topic from vetted courses, playlists, papers and articles - system design and backend fundamentals (Designed to Scale, Backend from First Principles), LLM foundations (six landmark papers), RAG and agentic AI (Maven lessons on RAG, enterprise agents and evals), agent harness and context engineering (Anthropic engineering articles), machine learning basics (Zero to Mastery ML), cloud security (Clouds Against Humanity wiki), typed functional thinking (Functional Programming in Scala), and Anthropic's Claude Certified Architect path. |
-| [windows-dev-setup](skills/windows-dev-setup/SKILL.md) | dev-tools | Cleans, inspects and customizes a Windows 10 or 11 developer workstation with Win11Debloat (bloatware, telemetry, Copilot/Recall; restore point first), System Informer or Sysinternals Process Explorer, Seelen UI and the VS Code Vibrancy Continued extension. |
+| [windows-dev-setup](skills/windows-dev-setup/SKILL.md) | dev-tools | Cleans, inspects and customizes a Windows 10 or 11 developer workstation with Win11Debloat (bloatware, telemetry, Copilot/Recall; restore point first), System Informer, Process Explorer or Argus (30-day usage history), Kudu (junk files, drivers), rustyfiles (File Explorer replacement), Seelen UI and the VS Code Vibrancy Continued extension. |
 | [home-wifi-diagnosis](skills/home-wifi-diagnosis/SKILL.md) | dev-tools | Diagnoses a slow or unstable home Wi-Fi network with a terminal coding agent (Claude Code, Codex) using a read-only four-stage audit (radio link, routing hops and double NAT, DNS latency, throughput and bufferbloat), then guides one-at-a-time router changes with a before/after table. |
 | [android-tv-setup](skills/android-tv-setup/SKILL.md) | dev-tools | Debloats an Android TV or Google TV reversibly over Wi-Fi ADB with CleanYourTV and a coding agent, replaces the stock launcher with the open-source Couch TV home screen and phone remote, and plays public live TV channels in VLC via the iptv-org playlist. |
 | [anti-ai-writing](skills/anti-ai-writing/SKILL.md) | writing-and-decisions | Writes and edits prose so it does not read as AI-generated, using the patterns catalogued on Wikipedia's \"Signs of AI writing\" page (WikiProject AI Cleanup). |
